@@ -1,0 +1,12 @@
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>{{ site.Params.grupo }}</strong> · {{ site.Params.enderezo }}</p>
+    <p class="social">
+      {{ with site.Params.email }}<a href="mailto:{{ . }}">Email</a>{{ end }}
+      {{ with site.Params.whatsapp }}<a href="https://wa.me/{{ . }}">WhatsApp</a>{{ end }}
+      {{ with site.Params.instagram }}<a href="https://instagram.com/{{ . }}">Instagram</a>{{ end }}
+      {{ with site.Params.youtube }}<a href="{{ . }}">YouTube</a>{{ end }}
+    </p>
+    <p class="small">© {{ now.Year }} {{ site.Title }}</p>
+  </div>
+</footer>

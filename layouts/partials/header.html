@@ -1,0 +1,16 @@
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="{{ site.Home.RelPermalink }}"><img src="{{ "images/logo.png" | relURL }}" alt="Logo Capoeira Luanda">Capoeira Luanda</a>
+    <input type="checkbox" id="menu-toggle" aria-label="Menú">
+    <label for="menu-toggle" class="burger"><span></span></label>
+    <nav>
+      {{ $cur := . }}
+      {{ range site.Menus.main }}
+        <a href="{{ .URL }}"{{ if $cur.IsMenuCurrent "main" . }} class="active"{{ end }}>{{ .Name }}</a>
+      {{ end }}
+      <span class="langs">
+        {{ range .AllTranslations }}{{ if ne .Language.Lang site.Language.Lang }}<a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}">{{ upper .Language.Lang }}</a>{{ end }}{{ end }}
+      </span>
+    </nav>
+  </div>
+</header>

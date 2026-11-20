@@ -1,0 +1,9 @@
+{{ $l := site.Language.Lang }}
+<table class="horarios">
+  <thead><tr><th>{{ i18n "dia" }}</th><th>{{ i18n "hora" }}</th><th>{{ i18n "grupo" }}</th><th>{{ i18n "nivel" }}</th></tr></thead>
+  <tbody>
+  {{ range site.Data.horarios }}
+    <tr><td>{{ index .dia $l }}</td><td>{{ .hora }}</td><td>{{ index .grupo $l }}</td><td>{{ index .nivel $l }}</td></tr>
+  {{ end }}
+  </tbody>
+</table>

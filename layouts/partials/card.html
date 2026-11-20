@@ -1,0 +1,8 @@
+<article class="card">
+  {{ with .Params.imaxe }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}
+  <div class="card-body">
+    <time>{{ .Date | time.Format ":date_long" }}</time>
+    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    <p>{{ .Summary | plainify | truncate 140 }}</p>
+  </div>
+</article>

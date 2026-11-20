@@ -1,0 +1,18 @@
+# PENDENTE: substituír polos horarios reais.
+# dia/grupo/nivel en galego (gl) e castelán (es).
+- dia: { gl: "Luns", es: "Lunes" }
+  hora: "19:30 – 21:00"
+  grupo: { gl: "Adultos", es: "Adultos" }
+  nivel: { gl: "Todos os niveis", es: "Todos los niveles" }
+- dia: { gl: "Mércores", es: "Miércoles" }
+  hora: "18:00 – 19:00"
+  grupo: { gl: "Nenos (6–12 anos)", es: "Niños (6–12 años)" }
+  nivel: { gl: "Iniciación", es: "Iniciación" }
+- dia: { gl: "Mércores", es: "Miércoles" }
+  hora: "19:30 – 21:00"
+  grupo: { gl: "Adultos", es: "Adultos" }
+  nivel: { gl: "Todos os niveis", es: "Todos los niveles" }
+- dia: { gl: "Venres", es: "Viernes" }
+  hora: "19:30 – 21:00"
+  grupo: { gl: "Roda e música", es: "Roda y música" }
+  nivel: { gl: "Todos os niveis", es: "Todos los niveles" }

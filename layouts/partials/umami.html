@@ -1,0 +1,5 @@
+{{- with site.Params.umami.websiteId -}}
+{{- if hugo.IsProduction -}}
+<script defer src="{{ site.Params.umami.src }}" data-website-id="{{ . }}"></script>
+{{- end -}}
+{{- end -}}

@@ -1,0 +1,18 @@
+{{ define "main" }}
+<section class="page-head"><div class="wrap"><h1>{{ .Title }}</h1>
+  {{ if eq .Section "eventos" }}<time>{{ .Date | time.Format ":date_long" }}</time>{{ end }}
+</div></section>
+<article class="wrap content">
+  {{ .Content }}
+  {{ if .Params.horarios }}<h2>{{ i18n "horarios" }}</h2>{{ partial "horarios.html" . }}{{ end }}
+  {{ if .Params.mapa }}<h2>{{ i18n "onde_estamos" }}</h2>
+    <p>{{ site.Params.enderezo }}</p>
+    <iframe class="mapa" src="{{ site.Params.mapa }}" loading="lazy" title="Mapa"></iframe>
+  {{ end }}
+  {{ if .Params.galeria }}
+    <div class="galeria">
+      {{ range .Params.galeria }}<a href="{{ .src | relURL }}"><img src="{{ .src | relURL }}" alt="{{ .alt }}" loading="lazy"></a>{{ end }}
+    </div>
+  {{ end }}
+</article>
+{{ end }}
