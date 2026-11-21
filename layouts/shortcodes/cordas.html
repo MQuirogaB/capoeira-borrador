@@ -3,7 +3,7 @@
 {{ range site.Data.cordas }}
   {{ $c := .cores }}
   <li>
-    <span class="corda" style="background: {{ if eq (len $c) 1 }}{{ index $c 0 | safeCSS }}{{ else }}repeating-linear-gradient(135deg, {{ index $c 0 | safeCSS }} 0 14px, {{ index $c 1 | safeCSS }} 14px 28px){{ end }}"></span>
+    <span class="corda" style="background: {{ if eq (len $c) 1 }}{{ index $c 0 | safeCSS }}{{ else }}linear-gradient(90deg, {{ index $c 0 | safeCSS }} 50%, {{ index $c 1 | safeCSS }} 50%){{ end }}"></span>
     <span class="corda-nome">{{ index . $l }}</span>
     {{ with .titulo }}<span class="corda-titulo">{{ index . $l }}</span>{{ end }}
   </li>
