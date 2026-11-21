@@ -12,7 +12,7 @@ Practicamos **Capoeira Regional Contemporánea**: partimos del método que Mestr
 
 ## De dónde viene el nombre
 
-El nombre homenajea a **Mestre Eziquiel Martins**, maestro de Mestre Jelon, que fundó el Grupo Luanda de Capoeira en Salvador de Bahía en 1963. Recuerda también a **Luanda**, capital de Angola y puerto desde el que muchas personas africanas esclavizadas fueron llevadas a las Américas, donde su cultura dio origen a la capoeira.
+El nombre homenajea a **Mestre Eziquiel Martins**, maestro de Mestre Jelon, que fundó el Grupo Luanda de Capoeira en Salvador de Bahía en 1963. Recuerda también a **Luanda**, capital de Angola y puerto desde el que muchas personas africanas esclavizadas fueron llevadas a las Américas, donde su cultura dio origen a la capoeira. Según la tradición del grupo, en lengua yoruba *Luanda* significa «la unión de la Luna y la Tierra».
 
 ## Los mestres
 
