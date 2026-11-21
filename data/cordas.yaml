@@ -1,0 +1,16 @@
+# Sistema de graduación de Capoeira Luanda (de menor a maior)
+- { cores: ["#efe6cf"], gl: "Crúa", es: "Cruda" }
+- { cores: ["#efe6cf", "#f2c618"], gl: "Crúa / amarela", es: "Cruda / amarilla" }
+- { cores: ["#f2c618"], gl: "Amarela", es: "Amarilla" }
+- { cores: ["#f2c618", "#f07c1b"], gl: "Amarela / laranxa", es: "Amarilla / naranja" }
+- { cores: ["#f07c1b"], gl: "Laranxa", es: "Naranja" }
+- { cores: ["#f07c1b", "#1f5fbf"], gl: "Laranxa / azul", es: "Naranja / azul" }
+- { cores: ["#1f5fbf"], gl: "Azul", es: "Azul", titulo: { gl: "Graduado", es: "Graduado" } }
+- { cores: ["#1f5fbf", "#2e8b3e"], gl: "Azul / verde", es: "Azul / verde", titulo: { gl: "Graduado", es: "Graduado" } }
+- { cores: ["#2e8b3e"], gl: "Verde", es: "Verde", titulo: { gl: "Instrutor", es: "Instructor" } }
+- { cores: ["#2e8b3e", "#6b3fa0"], gl: "Verde / morada", es: "Verde / morada", titulo: { gl: "Instrutor", es: "Instructor" } }
+- { cores: ["#6b3fa0"], gl: "Morada", es: "Morada", titulo: { gl: "Profesor", es: "Profesor" } }
+- { cores: ["#6b3fa0", "#6b3e1f"], gl: "Morada / marrón", es: "Morada / marrón", titulo: { gl: "Profesor", es: "Profesor" } }
+- { cores: ["#6b3e1f"], gl: "Marrón", es: "Marrón", titulo: { gl: "Contramestre", es: "Contramaestre" } }
+- { cores: ["#6b3e1f", "#111111"], gl: "Marrón / negra", es: "Marrón / negra", titulo: { gl: "Contramestre", es: "Contramaestre" } }
+- { cores: ["#111111"], gl: "Negra", es: "Negra", titulo: { gl: "Mestre", es: "Maestro" } }

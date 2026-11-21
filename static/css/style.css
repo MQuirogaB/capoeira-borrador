@@ -84,3 +84,17 @@ h3 { font-size: 1.5rem; margin: .2em 0; }
   .horarios th:nth-child(4), .horarios td:nth-child(4) { display: none; }
 }
 article.content { padding-bottom: 3rem; }
+
+/* Cordas */
+.cordas { list-style: none; padding: 0; margin: 1.5rem 0; display: grid; gap: .45rem; counter-reset: c; max-width: 760px; }
+.cordas li { display: grid; grid-template-columns: 2rem 120px 1fr auto; align-items: center; gap: .9rem; background: #fff; border-radius: 10px; padding: .5rem .9rem; box-shadow: 0 1px 4px rgba(0,0,0,.05); counter-increment: c; }
+.cordas li::before { content: counter(c); color: var(--gris); font-size: .85rem; text-align: right; }
+.corda { height: 14px; border-radius: 7px; box-shadow: inset 0 0 0 1px rgba(0,0,0,.15); }
+.corda-nome { font-weight: 600; }
+.corda-titulo { font-size: .8rem; background: var(--azul-palido); color: var(--azul-escuro); padding: .15rem .6rem; border-radius: 999px; font-weight: 600; }
+.instrumentos { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+.instrumentos div { background: #fff; border-radius: var(--radio); padding: 1rem 1.2rem; border-top: 4px solid var(--azul); box-shadow: 0 2px 10px rgba(0,0,0,.05); }
+.instrumentos h3 { color: var(--azul-escuro); margin-top: 0; }
+.instrumentos p { margin: 0; font-size: .95rem; }
+.content > ol, .content > blockquote { max-width: 760px; }
+@media (max-width: 560px) { .cordas li { grid-template-columns: 1.5rem 70px 1fr; } .corda-titulo { grid-column: 3; justify-self: start; } }

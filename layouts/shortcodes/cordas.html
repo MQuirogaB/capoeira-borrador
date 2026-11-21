@@ -1,0 +1,11 @@
+{{ $l := site.Language.Lang }}
+<ol class="cordas">
+{{ range site.Data.cordas }}
+  {{ $c := .cores }}
+  <li>
+    <span class="corda" style="background: {{ if eq (len $c) 1 }}{{ index $c 0 | safeCSS }}{{ else }}repeating-linear-gradient(135deg, {{ index $c 0 | safeCSS }} 0 14px, {{ index $c 1 | safeCSS }} 14px 28px){{ end }}"></span>
+    <span class="corda-nome">{{ index . $l }}</span>
+    {{ with .titulo }}<span class="corda-titulo">{{ index . $l }}</span>{{ end }}
+  </li>
+{{ end }}
+</ol>
