@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
-  {{ if and .IsHome site.Params.enConstrucion }}<meta name="robots" content="noindex">{{ end }}
+  {{ if site.Params.enConstrucion }}<meta name="robots" content="noindex">{{ end }}
   <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.descricion }}{{ end }}">
   {{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
   {{ end }}

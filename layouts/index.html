@@ -1,51 +1,16 @@
 {{ define "main" }}
 {{ if site.Params.enConstrucion }}
+{{ $entrar := "" }}{{ with site.GetPage "/inicio" }}{{ $entrar = .RelPermalink }}{{ end }}
 <section class="obras">
-  <img src="{{ "images/logo.png" | relURL }}" alt="Capoeira Luanda">
+  <a href="{{ $entrar }}" class="obras-logo" aria-label="{{ i18n "entrar" }}"><img src="{{ "images/logo.png" | relURL }}" alt="Capoeira Luanda"></a>
   <p class="eyebrow">{{ site.Params.mestres }}</p>
   <h1>{{ site.Title }}</h1>
   <p class="aviso">{{ i18n "en_construcion" }}</p>
   <p class="lead">{{ i18n "en_construcion_texto" }}</p>
-  {{ with site.Params.instagram }}<a class="btn" href="https://instagram.com/{{ . }}">Instagram</a>{{ end }}
+  <a class="btn" href="{{ $entrar }}">{{ i18n "entrar" }} →</a>
   <p class="langs-obras">{{ range .AllTranslations }}{{ if ne .Language.Lang site.Language.Lang }}<a href="{{ .RelPermalink }}">{{ .Language.LanguageName }}</a>{{ end }}{{ end }}</p>
 </section>
 {{ else }}
-<section class="hero">
-  <div class="wrap">
-   <div>
-    <p class="eyebrow">{{ site.Params.mestres }}</p>
-    <h1>{{ .Title }}</h1>
-    <p class="lead">{{ .Params.subtitulo }}</p>
-    <a class="btn" href="{{ with site.GetPage "/clases" }}{{ .RelPermalink }}{{ end }}">{{ i18n "ver_clases" }}</a>
-   </div>
-    <img class="hero-logo" src="{{ "images/logo.png" | relURL }}" alt="Capoeira Luanda">
-  </div>
-</section>
-
-<section class="wrap content">
-  {{ .Content }}
-</section>
-
-<section class="wrap">
-  <h2>{{ i18n "horarios" }}</h2>
-  {{ partial "horarios.html" . }}
-</section>
-
-<section class="wrap">
-  <h2>{{ i18n "proximos_eventos" }}</h2>
-  {{ $ev := where (where site.RegularPages "Section" "eventos") "Date" "ge" (now.AddDate 0 0 -1) }}
-  {{ with $ev }}
-    <div class="cards">{{ range first 3 .ByDate }}{{ partial "card.html" . }}{{ end }}</div>
-  {{ else }}
-    <p>{{ i18n "sen_eventos" }}</p>
-  {{ end }}
-</section>
-
-<section class="cta">
-  <div class="wrap">
-    <h2>{{ i18n "vir_probar" }}</h2>
-    <a class="btn" href="{{ with site.GetPage "/contacto" }}{{ .RelPermalink }}{{ end }}">{{ i18n "escribenos" }}</a>
-  </div>
-</section>
+{{ partial "portada.html" . }}
 {{ end }}
 {{ end }}

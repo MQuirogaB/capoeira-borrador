@@ -1,0 +1,38 @@
+{{ $h := site.Home }}
+<section class="hero">
+  <div class="wrap">
+   <div>
+    <p class="eyebrow">{{ site.Params.mestres }}</p>
+    <h1>{{ $h.Title }}</h1>
+    <p class="lead">{{ $h.Params.subtitulo }}</p>
+    <a class="btn" href="{{ with site.GetPage "/clases" }}{{ .RelPermalink }}{{ end }}">{{ i18n "ver_clases" }}</a>
+   </div>
+    <img class="hero-logo" src="{{ "images/logo.png" | relURL }}" alt="Capoeira Luanda">
+  </div>
+</section>
+
+<section class="wrap content">
+  {{ $h.Content }}
+</section>
+
+<section class="wrap">
+  <h2>{{ i18n "horarios" }}</h2>
+  {{ partial "horarios.html" . }}
+</section>
+
+<section class="wrap">
+  <h2>{{ i18n "proximos_eventos" }}</h2>
+  {{ $ev := where (where site.RegularPages "Section" "eventos") "Date" "ge" (now.AddDate 0 0 -1) }}
+  {{ with $ev }}
+    <div class="cards">{{ range first 3 .ByDate }}{{ partial "card.html" . }}{{ end }}</div>
+  {{ else }}
+    <p>{{ i18n "sen_eventos" }}</p>
+  {{ end }}
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>{{ i18n "vir_probar" }}</h2>
+    <a class="btn" href="{{ with site.GetPage "/contacto" }}{{ .RelPermalink }}{{ end }}">{{ i18n "escribenos" }}</a>
+  </div>
+</section>

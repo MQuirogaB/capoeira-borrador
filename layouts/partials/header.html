@@ -1,6 +1,7 @@
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="{{ site.Home.RelPermalink }}"><img src="{{ "images/logo.png" | relURL }}" alt="Logo Capoeira Luanda">Capoeira Luanda</a>
+    {{ $home := site.Home.RelPermalink }}{{ if site.Params.enConstrucion }}{{ with site.GetPage "/inicio" }}{{ $home = .RelPermalink }}{{ end }}{{ end }}
+    <a class="logo" href="{{ $home }}"><img src="{{ "images/logo.png" | relURL }}" alt="Logo Capoeira Luanda">Capoeira Luanda</a>
     <input type="checkbox" id="menu-toggle" aria-label="Menú">
     <label for="menu-toggle" class="burger"><span></span></label>
     <nav>
