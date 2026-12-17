@@ -1,4 +1,15 @@
 {{ define "main" }}
+{{ if site.Params.enConstrucion }}
+<section class="obras">
+  <img src="{{ "images/logo.png" | relURL }}" alt="Capoeira Luanda">
+  <p class="eyebrow">{{ site.Params.mestres }}</p>
+  <h1>{{ site.Title }}</h1>
+  <p class="aviso">{{ i18n "en_construcion" }}</p>
+  <p class="lead">{{ i18n "en_construcion_texto" }}</p>
+  {{ with site.Params.instagram }}<a class="btn" href="https://instagram.com/{{ . }}">Instagram</a>{{ end }}
+  <p class="langs-obras">{{ range .AllTranslations }}{{ if ne .Language.Lang site.Language.Lang }}<a href="{{ .RelPermalink }}">{{ .Language.LanguageName }}</a>{{ end }}{{ end }}</p>
+</section>
+{{ else }}
 <section class="hero">
   <div class="wrap">
    <div>
@@ -36,4 +47,5 @@
     <a class="btn" href="{{ with site.GetPage "/contacto" }}{{ .RelPermalink }}{{ end }}">{{ i18n "escribenos" }}</a>
   </div>
 </section>
+{{ end }}
 {{ end }}

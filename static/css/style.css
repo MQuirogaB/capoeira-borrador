@@ -103,3 +103,13 @@ article.content { padding-bottom: 3rem; }
 .mestres h3 { color: var(--azul-escuro); margin-top: 0; font-size: 1.8rem; }
 .mestres p { margin: 0 0 .7rem; }
 @media (max-width: 760px) { .mestres { grid-template-columns: 1fr; } }
+
+/* Portada en construción */
+body.construcion .site-header, body.construcion .site-footer { display: none; }
+.obras { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2rem 1.25rem; color: #fff; background: radial-gradient(circle at 50% 30%, var(--azul), var(--azul-escuro) 70%); }
+.obras img { width: min(260px, 60vw); background: #fff; border-radius: 50%; padding: 12px; box-shadow: 0 0 0 10px rgba(255,255,255,.12), 0 20px 50px rgba(0,0,0,.3); margin-bottom: 1.5rem; }
+.obras .eyebrow { text-transform: uppercase; letter-spacing: .15em; font-size: .85rem; color: #a9d0ec; font-weight: 600; margin: 0; }
+.obras h1 { margin: .3rem 0 1rem; }
+.obras .aviso { display: inline-block; background: var(--negro); color: #fff; font-weight: 600; padding: .5rem 1.2rem; border-radius: 999px; margin: 0 0 1rem; }
+.obras .lead { max-width: 520px; opacity: .92; font-size: 1.1rem; }
+.langs-obras a { color: #fff; opacity: .8; font-size: .9rem; }

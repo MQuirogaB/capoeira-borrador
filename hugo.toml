@@ -6,6 +6,8 @@ enableRobotsTXT = true
 buildFuture = true  # os eventos teñen data futura
 
 [params]
+  # true = a portada mostra "en construción" (sen menú). Pór a false cando a web estea lista.
+  enConstrucion = true
   # PENDENTE: datos reais do grupo
   grupo = "Capoeira Luanda"
   mestres = "Mestre Jelon · Mestre Guerreiro"
